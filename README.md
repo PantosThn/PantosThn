@@ -1,66 +1,37 @@
-<h1 align="center">
-  <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=435&lines=Welcome+to+my+GitHub!;" alt="Typing SVG" />
-</p>
+# Hi, I'm Thanos 👋
 
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
-</p>
+**Senior Data Scientist / AI Engineer at Elsevier**, working remotely from Athens 🇬🇷 with the team in Amsterdam 🇳🇱.
 
-## About Me
+I build language-model systems for scientific research: assistants that search the literature and cite their sources, and fine-tuned models that extract relationships from scientific text. Over 10+ years in data I've also worked in banking, consumer data and shipping.
 
-I'm a **Senior Data Scientist at Elsevier**, working remotely from Athens 🇬🇷 with the team in Amsterdam 🇳🇱.  
-Before that, I applied data science and machine learning to the financial sector at **Piraeus Bank**.
+I teach too: Big Data at **ATH/TECH**, and Python, machine learning and NLP at **Code.Hub**.
 
-I'm a <img src="https://skillicons.dev/icons?i=tensorflow" height="20" alt="TensorFlow" />  [**TensorFlow Certified Developer**](https://www.credential.net/f14b9d58-7ae6-4d47-be33-b18393006aec#acc.V8iNQ3eg), with a strong focus on:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/thanos-p-2080117b/)
+[![TensorFlow Certified Developer](https://img.shields.io/badge/TensorFlow-Certified_Developer-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.credential.net/f14b9d58-7ae6-4d47-be33-b18393006aec#acc.V8iNQ3eg)
 
-- **Natural Language Processing**
-- **Traditional Machine Learning**
-- **Time Series**
+## What I work on
 
-Beyond my work in industry, I also teach as a **Data Science Instructor** at **Code.Hub** and **AthTech**.  
-I'm passionate about breaking down complex topics, mentoring aspiring data scientists, and building elegant, real-world solutions through machine learning.
+- **LLM applications:** retrieval-augmented generation, and single- and multi-agent workflows with LangGraph
+- **Model fine-tuning:** BERT-family models for classification, LoRA for open LLMs, and the evaluation around them
+- **Forecasting and classical ML:** time series, clustering, churn and propensity models, route optimization
 
+## Featured projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| 🛰️ [Satellite Oil Storage Monitoring](https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring) | My MSc thesis: estimates how much oil is in a storage tank from the shadows in satellite images | TensorFlow, YOLOv3, FastAPI, Streamlit |
+| 🏛️ [Greek Economy RAG Assistant](https://github.com/PantosThn/rag-virtual-assistant-course) | Course project that answers questions about the Greek economy from Bank of Greece, IMF and Eurostat documents | LangChain, LangGraph, FastAPI |
+| 📈 [Time Series Tutorial](https://github.com/PantosThn/timeseries_tutorial) | Notebooks that go from the basics to SARIMAX, Prophet and gradient boosting | scikit-learn, LightGBM, XGBoost |
+| 🚢 [Merchant Vessel Sensor Pipeline](https://github.com/PantosThn/Merchant-Vessel-Sensor-Data-Pipeline) | Cleans vessel AIS data and adds sea-current features | FastAPI, Pydantic, Docker |
+| 🔎 [OCR Microservice](https://github.com/PantosThn/ocr-microservice-fastapi) | Extracts text from images through an authenticated API | FastAPI, Tesseract, Docker |
 
-## Tech Stack
+## Tools
 
-<p align="left">
-  <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=python,r" />
+![Python, R, PyTorch, TensorFlow, scikit-learn, FastAPI, Docker, AWS, Azure, PostgreSQL, Git](https://skillicons.dev/icons?i=python,r,pytorch,tensorflow,sklearn,fastapi,docker,aws,azure,postgres,git)
 
-  <!-- ML / Data Science Frameworks -->
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+Also: LangChain, LangGraph, Hugging Face, Databricks, MLflow, PySpark, Airflow, SQL
 
-  <!-- Dev Tools -->
-  <img src="https://skillicons.dev/icons?i=fastapi,vscode,git,docker,pycharm" />
+## Education
 
-  <!-- Cloud & Infra -->
-  <img src="https://skillicons.dev/icons?i=aws,azure,linux,postgres,github" />
-</p>
-
-
----
-
-## Current Focus
-
-- Scientific NLP & relationship extraction  
-- Virtual assistants with LangGraph
-- Time series forecasting and transformer models 
-
----
-
-## Featured Projects
-
-- **🛰 Satellite Oil Storage Monitoring**  
-  [Repo](https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring) — predicting oil reserves using PyTorch and satellite imagery.
-
-- **OCR Microservice with FastAPI**  
-  [Repo](https://github.com/PantosThn/ocr-microservice-fastapi) — production-ready OCR pipeline using FastAPI and Tesseract.
-
-- **Time Series Tutorial**  
-  [Repo](https://github.com/PantosThn/timeseries_tutorial) — hands-on notebooks covering classic + deep learning forecasting methods.
-
----
-
+- **MSc Data Science and Machine Learning**, National Technical University of Athens (9.1/10)
+- **BSc Economics**, University of Piraeus (first in class)
