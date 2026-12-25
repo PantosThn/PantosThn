@@ -1,6 +1,6 @@
-# Hi, I'm Thanos 👋
+# Hi, I'm Thanos
 
-**Senior Data Scientist / AI Engineer at Elsevier**, working remotely from Athens 🇬🇷 with the team in Amsterdam 🇳🇱.
+**Senior Data Scientist / AI Engineer at Elsevier**, working remotely from Athens with the team in Amsterdam.
 
 I build language-model systems for scientific research: assistants that search the literature and cite their sources, and fine-tuned models that extract relationships from scientific text. Over 10+ years in data I've also worked in banking, consumer data and shipping.
 
@@ -18,12 +18,12 @@ I teach too: Big Data at **ATH/TECH**, and Python, machine learning and NLP at *
 
 | Project | What it does | Built with |
 |---|---|---|
-| ⚡ [Greece Electricity Advisor](https://poso.kaiei.workers.dev/) | Free web app that estimates what each electricity tariff in Greece would cost your household over the next one or two years | Python, time series forecasting, FastAPI, Cloudflare |
-| 🛰️ [Satellite Oil Storage Monitoring](https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring) | My MSc thesis: estimates how much oil is in a storage tank from the shadows in satellite images | TensorFlow, YOLOv3, FastAPI, Streamlit |
-| 🏛️ [Greek Economy RAG Assistant](https://github.com/PantosThn/rag-virtual-assistant-course) | Course project that answers questions about the Greek economy from Bank of Greece, IMF and Eurostat documents | LangChain, LangGraph, FastAPI |
-| 📈 [Time Series Tutorial](https://github.com/PantosThn/timeseries_tutorial) | Notebooks that go from the basics to SARIMAX, Prophet and gradient boosting | scikit-learn, LightGBM, XGBoost |
-| 🚢 [Merchant Vessel Sensor Pipeline](https://github.com/PantosThn/Merchant-Vessel-Sensor-Data-Pipeline) | Cleans vessel AIS data and adds sea-current features | FastAPI, Pydantic, Docker |
-| 🔎 [OCR Microservice](https://github.com/PantosThn/ocr-microservice-fastapi) | Extracts text from images through an authenticated API | FastAPI, Tesseract, Docker |
+| [Greece Electricity Advisor](https://poso.kaiei.workers.dev/) | Free web app that estimates what each electricity tariff in Greece would cost your household over the next one or two years | Python, time series forecasting, FastAPI, Cloudflare |
+| [Satellite Oil Storage Monitoring](https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring) | My MSc thesis: estimates how much oil is in a storage tank from the shadows in satellite images | TensorFlow, YOLOv3, FastAPI, Streamlit |
+| [Greek Economy RAG Assistant](https://github.com/PantosThn/rag-virtual-assistant-course) | Course project that answers questions about the Greek economy from Bank of Greece, IMF and Eurostat documents | LangChain, LangGraph, FastAPI |
+| [Time Series Tutorial](https://github.com/PantosThn/timeseries_tutorial) | Notebooks that go from the basics to SARIMAX, Prophet and gradient boosting | scikit-learn, LightGBM, XGBoost |
+| [Merchant Vessel Sensor Pipeline](https://github.com/PantosThn/Merchant-Vessel-Sensor-Data-Pipeline) | Cleans vessel AIS data and adds sea-current features | FastAPI, Pydantic, Docker |
+| [OCR Microservice](https://github.com/PantosThn/ocr-microservice-fastapi) | Extracts text from images through an authenticated API | FastAPI, Tesseract, Docker |
 
 ## Tools
 
