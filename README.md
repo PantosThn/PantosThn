@@ -7,7 +7,6 @@ I build language-model systems for scientific research: assistants that search t
 I teach too: Big Data at **ATH/TECH**, and Python, machine learning and NLP at **Code.Hub**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/thanos-p-2080117b/)
-[![TensorFlow Certified Developer](https://img.shields.io/badge/TensorFlow-Certified_Developer-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.credential.net/f14b9d58-7ae6-4d47-be33-b18393006aec#acc.V8iNQ3eg)
 
 ## What I work on
 
@@ -19,6 +18,7 @@ I teach too: Big Data at **ATH/TECH**, and Python, machine learning and NLP at *
 
 | Project | What it does | Built with |
 |---|---|---|
+| ⚡ [Greece Electricity Advisor](https://poso.kaiei.workers.dev/) | Free web app that estimates what each electricity tariff in Greece would cost your household over the next one or two years | Python, time series forecasting, FastAPI, Cloudflare |
 | 🛰️ [Satellite Oil Storage Monitoring](https://github.com/PantosThn/Satellite-Oil-Storage-Monitoring) | My MSc thesis: estimates how much oil is in a storage tank from the shadows in satellite images | TensorFlow, YOLOv3, FastAPI, Streamlit |
 | 🏛️ [Greek Economy RAG Assistant](https://github.com/PantosThn/rag-virtual-assistant-course) | Course project that answers questions about the Greek economy from Bank of Greece, IMF and Eurostat documents | LangChain, LangGraph, FastAPI |
 | 📈 [Time Series Tutorial](https://github.com/PantosThn/timeseries_tutorial) | Notebooks that go from the basics to SARIMAX, Prophet and gradient boosting | scikit-learn, LightGBM, XGBoost |
